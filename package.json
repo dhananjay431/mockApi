@@ -1,0 +1,11 @@
+{
+  "name": "mockapi",
+  "version": "1.0.0",
+  "description": "Mock API interceptor",
+  "scripts": {
+    "minify": "node minify.js"
+  },
+  "devDependencies": {
+    "terser": "^5.31.0"
+  }
+}
